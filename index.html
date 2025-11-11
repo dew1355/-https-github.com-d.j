@@ -1,3 +1,54 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>ข้อความน่ารัก</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background-color: #b9aaff; /* ม่วงพาสเทลออกฟ้า */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif; /* ฟอนต์แบบเดิม */
+            overflow: hidden;
+            position: relative;
+        }
+
+        p {
+            color: #000000;
+            font-size: 30px;
+            z-index: 10;
+            text-align: center;
+        }
+
+        /* ดาว */
+        .star {
+            position: absolute;
+            width: 5px;
+            height: 5px;
+            background: yellow;
+            border-radius: 50%;
+            animation: twinkle 2s infinite alternate;
+        }
+
+        @keyframes twinkle {
+            0% { opacity: 0.3; transform: scale(1); }
+            50% { opacity: 1; transform: scale(1.5); }
+            100% { opacity: 0.3; transform: scale(1); }
+        }
+
+        /* แมว */
+        .cat {
+            position: absolute;
+            font-size: 24px;
+            animation: float 5s infinite alternate;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
             100% { transform: translateY(0); }
         }
     </style>
@@ -13,9 +64,8 @@
     <div class="star" style="top: 90%; left: 10%;"></div>
 
     <!-- แมวตัวน่ารัก -->
-    <div class="cat" style="top: 20%; left: 10%;">ദ്ദി/ᐠ｡‸｡ᐟ\
- </div>
-    <div class="cat" style="top: 60%; left: 50%;">"૮₍ ˶•⤙•˶ ₎ა</div>
-    <div class="cat" style="top: 40%; left: 80%;">₍^. .^₎⟆</div>
+    <div class="cat" style="top: 20%; left: 10%;">🐱</div>
+    <div class="cat" style="top: 60%; left: 50%;">🐱</div>
+    <div class="cat" style="top: 40%; left: 80%;">🐱</div>
 </body>
 </html>
